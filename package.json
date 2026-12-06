@@ -15,6 +15,6 @@
   },
   "dependencies": {
     "@vercel/functions": "3.6.1",
-    "mysql2": "^3.24.6"
+    "mysql2": "^3.26.1"
   }
 }
